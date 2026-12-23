@@ -1,7 +1,18 @@
 {
   "author": "XUÂN HOÀ XE ĐẦU KÉO",
+  "brand": "XUÂN HOÀ XE ĐẦU KÉO",
   "signature": "XUÂN HOÀ XE ĐẦU KÉO",
+  "short_description": "Không gian ứng dụng AI & tự động hóa thực chiến của XUÂN HOÀ XE ĐẦU KÉO",
+  "tagline": "Hệ sinh thái tự động hóa & nội dung số",
+  "page_title": "XUÂN HOÀ XE ĐẦU KÉO — Siêu Thị Ứng Dụng AI",
+  "avatar_path": "custom/avatar_xuan_hoa.png",
   "upstream_repo": "https://github.com/tuangemini/kc2027.life",
+  "github_fork_repo": "https://github.com/xuanhoa-xedaukeo/kc2027.life",
+  "contact_public": {
+    "phone": "",
+    "bank_account": "",
+    "api_key": ""
+  },
   "workspace_dir": "C:\\Users\\Admin\\Desktop\\Antigravity_Workspace\\kc2027-life",
   "lego_architecture": {
     "core": "core/ (lõi gốc nguyên bản 100%, chỉ đọc)",
@@ -24,5 +35,6 @@
     "no_secrets_in_git": true,
     "scanner_script": "custom/kiem_tra_bao_mat.py"
   },
-  "python_launcher": "py"
+  "python_launcher": "py",
+  "github_pages_url": "https://xuanhoa-xedaukeo.github.io/kc2027.life/"
 }

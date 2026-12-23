@@ -21,9 +21,19 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+CUSTOM_DIR = Path(__file__).resolve().parent
+CONFIG_PATH = CUSTOM_DIR / "config_ca_nhan.json"
+CUSTOM_INDEX_PATH = CUSTOM_DIR / "index_xuan_hoa.html"
 HOST = "127.0.0.1"
 PORT = int(os.environ.get("KC2027_PORT", "8207"))
 STOP_EVENT = threading.Event()
+
+
+def _load_config() -> dict:
+    try:
+        return json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {"author": "XUÂN HOÀ XE ĐẦU KÉO", "brand": "XUÂN HOÀ XE ĐẦU KÉO"}
 
 
 def _hotkey_watcher() -> None:
@@ -45,24 +55,34 @@ def _hotkey_watcher() -> None:
 
 
 class KC2027Handler(SimpleHTTPRequestHandler):
+    def _send_bytes(self, body: bytes, content_type: str, status: int = 200) -> None:
+        self.send_response(status)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
     def do_GET(self) -> None:
-        if self.path.split("?", 1)[0] == "/api/health":
+        clean_path = self.path.split("?", 1)[0]
+        if clean_path == "/api/health":
+            cfg = _load_config()
             payload = json.dumps(
                 {
                     "status": "ok",
                     "service": "kc2027.life-local",
-                    "author": "XUÂN HOÀ XE ĐẦU KÉO",
+                    "author": cfg.get("author", "XUÂN HOÀ XE ĐẦU KÉO"),
+                    "brand": cfg.get("brand", "XUÂN HOÀ XE ĐẦU KÉO"),
+                    "override_index": "custom/index_xuan_hoa.html" if CUSTOM_INDEX_PATH.exists() else None,
                     "port": PORT,
                     "emergency_stop": "Ctrl + Shift + Q",
                 },
                 ensure_ascii=False,
             ).encode("utf-8")
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
-            self.send_header("Content-Length", str(len(payload)))
-            self.send_header("Cache-Control", "no-store")
-            self.end_headers()
-            self.wfile.write(payload)
+            self._send_bytes(payload, "application/json; charset=utf-8")
+            return
+        if clean_path in ("/", "/index.html") and CUSTOM_INDEX_PATH.exists():
+            self._send_bytes(CUSTOM_INDEX_PATH.read_bytes(), "text/html; charset=utf-8")
             return
         super().do_GET()
 

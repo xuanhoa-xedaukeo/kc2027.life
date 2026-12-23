@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XUÂN HOÀ XE ĐẦU KÉO — Siêu Thị Ứng Dụng AI</title>
+  <meta name="description" content="Siêu Thị Ứng Dụng &amp; Cổng Di Sản Diamond xAI 2027 tự động cập nhật từ catalog.json. Dành riêng cho học viên đi làm 38–58 tuổi: chỉ cần Copy &amp; Paste để khỏe Thân chạy bộ sáng Vrace, an Tâm, sáng Trí và giàu thời gian cùng XUÂN HOÀ XE ĐẦU KÉO.">
+  <link rel="canonical" href="https://xuanhoa-xedaukeo.github.io/kc2027.life/">
+  <meta property="og:title" content="XUÂN HOÀ XE ĐẦU KÉO — Siêu Thị Ứng Dụng AI">
+  <meta property="og:description" content="Từ bỡ ngỡ công nghệ sang làm chủ AI nhàn thân, khỏe Thân chạy bộ sáng Vrace, an Tâm, sáng Trí và kiến tạo di sản nhiều thế hệ cùng XUÂN HOÀ XE ĐẦU KÉO.">
+  <meta property="og:url" content="https://xuanhoa-xedaukeo.github.io/kc2027.life/">
+  <meta property="og:image" content="https://xuanhoa-xedaukeo.github.io/kc2027.life/custom/avatar_xuan_hoa.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="theme-color" content="#0d3b34">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://xuanhoa-xedaukeo.github.io/kc2027.life/#website",
+        "url": "https://xuanhoa-xedaukeo.github.io/kc2027.life/",
+        "name": "XUÂN HOÀ XE ĐẦU KÉO — Siêu Thị Ứng Dụng AI",
+        "inLanguage": "vi-VN",
+        "description": "Siêu Thị Ứng Dụng & Cẩm Nang 6 Trang Lộc dành cho học viên 38–58 tuổi của XUÂN HOÀ XE ĐẦU KÉO."
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://xuanhoa-xedaukeo.github.io/kc2027.life/#organization",
+        "name": "XUÂN HOÀ XE ĐẦU KÉO",
+        "url": "https://xuanhoa-xedaukeo.github.io/kc2027.life/",
+        "founder": {
+          "@type": "Person",
+          "name": "XUÂN HOÀ XE ĐẦU KÉO"
+        },
+        "sameAs": [
+          "#",
+          "#cong-diamond"
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg-page: #f6f8f6;
+      --bg-surface: #ffffff;
+      --bg-soft: #ecf4f0;
+      --brand-deep: #0b3932;
+      --brand-main: #115e54;
+      --brand-bright: #0f766e;
+      --gold: #c68619;
+      --gold-soft: #fef6e4;
+      --text-main: #162320;
+      --text-muted: #465753;
+      --border: #d5e2dd;
+      --ok: #0d7a5f;
+      --shadow-sm: 0 4px 16px rgba(11, 57, 50, 0.06);
+      --shadow-md: 0 14px 34px rgba(11, 57, 50, 0.12);
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --font-scale: 1;
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-size: calc(16px * var(--font-scale));
+    }
+    body {
+      margin: 0;
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1180px, 92vw); margin: 0 auto; }
+
+    /* Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      color: var(--brand-deep);
+    }
+    .brand-avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      box-shadow: 0 4px 12px rgba(198, 134, 25, 0.28);
+    }
+    .brand-sub {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-link {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      transition: background 0.18s, color 0.18s;
+    }
+    .nav-link:hover, .nav-link.active {
+      background: var(--bg-soft);
+      color: var(--brand-deep);
+    }
+    .font-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--bg-soft);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .font-btn {
+      border: none;
+      background: #fff;
+      color: var(--brand-deep);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.86rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .font-btn:hover { background: var(--gold-soft); }
+
+    /* Hero */
+    .hero {
+      padding: 46px 0 40px;
+      background:
+        radial-gradient(circle at 12% 16%, rgba(198, 134, 25, 0.15), transparent 44%),
+        radial-gradient(circle at 90% 10%, rgba(15, 118, 110, 0.16), transparent 44%),
+        linear-gradient(180deg, #ffffff 0%, #f1f6f4 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.28fr 0.92fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: #8a5b08;
+      border: 1px solid rgba(198, 134, 25, 0.35);
+      font-weight: 800;
+      font-size: 0.88rem;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(1.9rem, 3.7vw, 2.95rem);
+      line-height: 1.24;
+      font-weight: 900;
+      color: var(--brand-deep);
+      text-wrap: balance;
+    }
+    .hero h1 .accent { color: var(--gold); }
+    .hero-lead {
+      font-size: clamp(1.02rem, 1.35vw, 1.16rem);
+      color: var(--text-muted);
+      margin: 0 0 22px;
+      text-wrap: pretty;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.98rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.16s, box-shadow 0.16s, background 0.16s;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand-deep), var(--brand-bright));
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(11, 57, 50, 0.24);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(11, 57, 50, 0.3); }
+    .btn-gold {
+      background: #fff;
+      color: var(--brand-deep);
+      border-color: var(--gold);
+    }
+    .btn-gold:hover { background: var(--gold-soft); transform: translateY(-2px); }
+
+    /* Founder Card */
+    .founder-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+    .founder-portrait {
+      width: 138px;
+      height: 138px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--gold);
+      box-shadow: 0 10px 26px rgba(11, 57, 50, 0.18);
+      margin-bottom: 14px;
+    }
+    .founder-verse {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--brand-deep);
+      background: var(--gold-soft);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 0 0 12px;
+      border: 1px solid rgba(198, 134, 25, 0.3);
+    }
+    .founder-sign {
+      font-weight: 900;
+      font-size: 1.08rem;
+      color: #8a5b08;
+      letter-spacing: 0.02em;
+    }
+
+    /* Community Impact Clock */
+    .clock-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .clock-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+    .clock-val {
+      display: block;
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      font-weight: 900;
+      color: var(--brand-deep);
+      line-height: 1.2;
+    }
+    .clock-lbl {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+    section { padding: 54px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 30px;
+    }
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.84rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .section-head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.55rem, 2.8vw, 2.2rem);
+      font-weight: 900;
+      color: var(--brand-deep);
+      text-wrap: balance;
+    }
+    .section-head p { margin: 0; color: var(--text-muted); font-size: 1.02rem; }
+
+    /* Search & Filters */
+    .filter-panel {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      gap: 14px;
+    }
+    .search-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1 1 280px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 1rem;
+      color: var(--text-main);
+      background: var(--bg-page);
+    }
+    .search-input:focus { outline: none; border-color: var(--brand-bright); background: #fff; }
+    .chips-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .chip-group { display: flex; gap: 8px; flex-wrap: wrap; }
+    .chip {
+      border: 1.5px solid var(--border);
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s;
+    }
+    .chip:hover { border-color: var(--brand-bright); background: var(--bg-soft); }
+    .chip.active {
+      background: var(--brand-deep);
+      color: #fff;
+      border-color: var(--brand-deep);
+    }
+    .chip.tier-active {
+      background: var(--gold);
+      color: #fff;
+      border-color: var(--gold);
+    }
+
+    /* App Cards */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 20px;
+    }
+    .app-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s;
+    }
+    .app-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--brand-bright);
+    }
+    .app-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .app-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: var(--bg-soft);
+      display: grid;
+      place-items: center;
+      font-size: 1.55rem;
+      flex-shrink: 0;
+    }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .badge-public { background: #e3f5ee; color: #0a5f49; }
+    .badge-diamond { background: #fef3d6; color: #8c5905; border: 1px solid rgba(198,134,25,.35); }
+    .badge-pillar { background: var(--bg-soft); color: var(--brand-deep); }
+    .badge-rt-web { background: #e6f9ef; color: #0a6847; border: 1px solid #a7e4c5; }
+    .badge-rt-hybrid { background: #fff8e1; color: #8a5b00; border: 1px solid #f2d27a; }
+    .badge-rt-pc { background: #e8f1ff; color: #164e96; border: 1px solid #b6d1fa; }
+    .chip.rt-active { background: #0f766e; color: #fff; border-color: #0f766e; }
+    .chip.lvl-active { background: #6b21a8; color: #fff; border-color: #6b21a8; }
+    .search-tools-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 4px;
+      border-top: 1px dashed var(--border);
+    }
+    .result-count-bar {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--brand-deep);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn-reset-filter {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .btn-reset-filter:hover { background: var(--gold-soft); color: var(--brand-deep); border-color: var(--gold); }
+    .quick-ask-form {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+      text-align: left;
+    }
+    .quick-ask-input {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,.35);
+      background: rgba(255,255,255,.95);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+    .quick-ask-status {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #fde68a;
+      min-height: 20px;
+    }
+    .copy-pc-btn {
+      flex: 1 1 200px;
+      border: 1.5px solid var(--brand-deep);
+      background: #fff;
+      color: var(--brand-deep);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 10px 13px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background 0.16s, color 0.16s, transform 0.14s;
+    }
+    .copy-pc-btn:hover { background: var(--bg-soft); transform: translateY(-1px); }
+    .copy-pc-btn.copied { background: var(--ok); color: #fff; border-color: var(--ok); }
+    .web-copy-tip {
+      display: none;
+      margin-top: 6px;
+      background: #fffbeb;
+      border: 1px solid #f59e0b;
+      color: #78350f;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+    .web-copy-tip.show { display: block; }
+
+    .app-card h3 {
+      margin: 2px 0 0;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--brand-deep);
+      text-wrap: balance;
+    }
+    .pain-box {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--brand-deep);
+    }
+    .app-desc {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      flex: 1;
+    }
+    .app-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding-top: 6px;
+      border-top: 1px dashed var(--border);
+    }
+    .app-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+    .copy-install-btn {
+      flex: 1 1 200px;
+      border: none;
+      background: linear-gradient(135deg, var(--brand-deep), var(--brand-bright));
+      color: #fff;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 11px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background 0.16s, transform 0.14s;
+    }
+    .copy-install-btn:hover { transform: translateY(-1px); }
+    .copy-install-btn.copied { background: var(--ok); }
+    .open-app-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-weight: 800;
+      font-size: 0.88rem;
+      color: var(--brand-deep);
+      background: #fff;
+    }
+    .open-app-link:hover { background: var(--gold-soft); border-color: var(--gold); }
+    .preview-prompt-btn {
+      width: 100%; border: 1.5px solid var(--brand-bright); border-radius: 11px;
+      padding: 9px 12px; font-family: inherit; font-weight: 800; font-size: 0.88rem;
+      background: #f0fdfa; color: var(--brand-deep); cursor: pointer;
+    }
+    .preview-prompt-btn:hover { background: #ccfbf1; }
+    .copy-install-btn.is-secondary, .copy-pc-btn.is-secondary {
+      background: #f3f6f5; color: var(--brand-deep); border: 1.5px solid var(--border); box-shadow: none;
+    }
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 999;
+      background: rgba(11, 31, 27, 0.72); backdrop-filter: blur(4px);
+      align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      width: min(920px, 96vw); max-height: 90vh; overflow-y: auto;
+      background: #fff; border-radius: 22px; padding: 24px;
+      border: 2px solid var(--gold); box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .modal-head h3 { margin: 0; font-size: 1.25rem; font-weight: 900; color: var(--brand-deep); }
+    .modal-close {
+      border: 1.5px solid var(--border); background: var(--bg-soft); color: var(--brand-deep);
+      border-radius: 10px; font-size: 1.1rem; font-weight: 900; padding: 6px 12px; cursor: pointer;
+    }
+    .req-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px;
+      background: var(--bg-page); border: 1px solid var(--border); border-radius: 14px; padding: 12px;
+      font-size: 0.9rem;
+    }
+    .req-item strong { display: block; color: var(--brand-deep); font-size: 0.8rem; text-transform: uppercase; }
+    .modal-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .modal-tab {
+      border: 1.5px solid var(--border); background: #fff; color: var(--brand-deep);
+      font-family: inherit; font-weight: 800; font-size: 0.9rem; padding: 9px 14px; border-radius: 11px; cursor: pointer;
+    }
+    .modal-tab.active { background: var(--brand-deep); color: #fde68a; border-color: var(--brand-deep); }
+    .prompt-pre {
+      margin: 0; padding: 16px; border-radius: 14px; background: #0f1f1c; color: #f0fdf4;
+      font-family: "Be Vietnam Pro", Consolas, monospace; font-size: 0.95rem; line-height: 1.65;
+      white-space: pre-wrap; word-break: break-word; max-height: 44vh; overflow-y: auto;
+      border: 1px solid #1e423b;
+    }
+
+    /* 3 Lego Drawers */
+    .lego-section {
+      background: #fff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .lego-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .lego-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+    .lego-num {
+      display: inline-block;
+      background: var(--brand-deep);
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.84rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .lego-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.16rem;
+      font-weight: 800;
+      color: var(--brand-deep);
+    }
+    .lego-card p { margin: 0; color: var(--text-muted); font-size: 0.96rem; }
+
+    /* Diamond Gateway + Zalo */
+    .diamond-banner {
+      background: linear-gradient(145deg, #0b3932 0%, #12584d 60%, #186a5e 100%);
+      color: #fff;
+      border-radius: 26px;
+      padding: 36px 28px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .diamond-banner h2 {
+      margin: 0 0 12px;
+      font-size: clamp(1.45rem, 2.7vw, 2.15rem);
+      color: #fde68a;
+      font-weight: 900;
+      text-wrap: balance;
+    }
+    .diamond-banner p { margin: 0 0 16px; color: rgba(255,255,255,.92); font-size: 1.02rem; }
+    .zalo-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(253, 230, 138, 0.4);
+      border-radius: 18px;
+      padding: 22px;
+      text-align: center;
+    }
+    .zalo-phone {
+      display: block;
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: #fde68a;
+      margin: 6px 0 14px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--brand-deep);
+      color: rgba(255, 255, 255, 0.9);
+      padding: 36px 0;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 700; }
+    .footer-links a { color: #fde68a; }
+    .footer-links a:hover { text-decoration: underline; }
+
+    .scroll-top {
+      position: fixed;
+      right: 20px;
+      bottom: 22px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: none;
+      background: var(--brand-deep);
+      color: #fff;
+      font-size: 1.25rem;
+      font-weight: 900;
+      box-shadow: 0 8px 20px rgba(11, 57, 50, 0.35);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .scroll-top.visible { opacity: 1; pointer-events: auto; }
+    .scroll-top:hover { background: var(--gold); transform: translateY(-2px); }
+
+    @media (max-width: 860px) {
+      .hero-grid, .diamond-banner { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <img class="brand-avatar" src="custom/avatar_xuan_hoa.png" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='36' fill='%230b3932'/%3E%3Crect x='12' y='12' width='176' height='176' rx='28' fill='none' stroke='%23fde68a' stroke-width='6'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23fde68a' font-family='Arial,sans-serif' font-size='78' font-weight='900'%3EXH%3C/text%3E%3C/svg%3E'" alt="XUÂN HOÀ XE ĐẦU KÉO">
+        <span>
+          XUÂN HOÀ XE ĐẦU KÉO
+          <span class="brand-sub">Hệ sinh thái tự động hóa & nội dung số</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a class="nav-link active" href="#sieu-thi">Siêu Thị Ứng&nbsp;Dụng</a>
+        <a class="nav-link" href="yeu-cau.html">✨ Yêu Cầu Ứng&nbsp;Dụng</a>
+        <a class="nav-link" href="cam-nang-bat-dau.html">Cẩm Nang 6 Trang&nbsp;Lộc</a>
+        <a class="nav-link" href="#kien-truc-lego">Kiến Trúc 3&nbsp;Ngăn</a>
+        <a class="nav-link" href="#cong-diamond">Telegram&nbsp;Bot</a>
+        <a class="nav-link" href="#">Trang Chủ Xuân Hoà</a>
+      </nav>
+
+      <div class="font-controls" aria-label="Điều chỉnh cỡ chữ">
+        <button class="font-btn" type="button" onclick="adjustFont(-0.08)">A-</button>
+        <button class="font-btn" type="button" onclick="resetFont()">Chuẩn</button>
+        <button class="font-btn" type="button" onclick="adjustFont(0.08)">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-pill">✨ Cổng Di Sản Diamond xAI 2027 • Tự Động Cập Nhật Từ catalog.json</div>
+            <h1>
+              Từ Bỡ Ngỡ Công Nghệ<br>
+              <span class="accent">Sang Làm Chủ AI</span> Nhàn&nbsp;Thân
+            </h1>
+            <p class="hero-lead">
+              Dành riêng cho học viên đi làm 38–58 tuổi chưa từng viết mã:
+              chỉ cần bấm <strong>Copy &amp; Paste</strong> để vận hành mượt mà trên máy Windows,
+              giải phóng thời gian mỗi tuần cho chạy bộ sáng <strong>Vrace</strong> khỏe&nbsp;Thân,
+              giữ an&nbsp;Tâm, sáng&nbsp;Trí và gieo di sản cho nhiều thế&nbsp;hệ.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="yeu-cau.html">✨ Yêu Cầu Ứng Dụng Mới / Nâng&nbsp;Cấp</a>
+              <button class="btn btn-gold" type="button" id="copyBootstrapPcBtn">🧰 Lệnh Chuẩn Bị Máy Windows Lần&nbsp;Đầu</button>
+              <button class="btn btn-gold" type="button" id="copyGeminiIndexBtn">📋 Copy Link Danh Mục Cho&nbsp;Gemini</button>
+              <button class="btn btn-gold" type="button" id="copySkill10sBtn">⚡ Copy Lệnh Nạp Skill (10&nbsp;Giây)</button>
+            </div>
+            <div style="display:flex;gap:14px;flex-wrap:wrap;font-weight:700;font-size:0.92rem;color:var(--brand-bright);">
+              <a href="cam-nang-bat-dau.html" style="text-decoration:underline;">📖 Mở Cẩm Nang Bắt Đầu Từ Số 0</a>
+              <a href="skill-hoc-vien/nap-skill-gemini.html" style="text-decoration:underline;">📘 Cẩm Nang Nạp Skill 6 Trang Lộc</a>
+              <a href="#cong-diamond" target="_blank" rel="noopener" style="text-decoration:underline;">💬 Liên Hệ XUÂN HOÀ XE ĐẦU KÉO</a>
+            </div>
+          </div>
+
+          <aside class="founder-card">
+            <img class="founder-portrait" src="custom/avatar_xuan_hoa.png" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='36' fill='%230b3932'/%3E%3Crect x='12' y='12' width='176' height='176' rx='28' fill='none' stroke='%23fde68a' stroke-width='6'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23fde68a' font-family='Arial,sans-serif' font-size='78' font-weight='900'%3EXH%3C/text%3E%3C/svg%3E'" alt="Chân dung XUÂN HOÀ XE ĐẦU KÉO">
+            <blockquote class="founder-verse">
+              “Sáng bước Vrace cho thân bền nhịp thở,<br>
+              Chiều mượn trợ lý mở lối nhàn thân.<br>
+              Từ bỡ ngỡ sang tự chủ ân cần,<br>
+              Để di sản trao đời thêm rạng&nbsp;rỡ.”
+            </blockquote>
+            <div class="founder-sign">XUÂN HOÀ XE ĐẦU KÉO</div>
+            <div style="font-size:0.86rem;color:var(--text-muted);margin-top:4px;">Hệ sinh thái tự động hóa & nội dung số</div>
+          </aside>
+        </div>
+
+        <div class="clock-grid" aria-label="Đồng hồ giá trị cộng đồng">
+          <div class="clock-item">
+            <span class="clock-val" id="statTotalApps">20</span>
+            <span class="clock-lbl">Ứng dụng sẵn sàng 1&nbsp;chạm</span>
+          </div>
+          <div class="clock-item">
+            <span class="clock-val" id="statWeeklyHours">87 giờ</span>
+            <span class="clock-lbl">Tiết kiệm mỗi tuần / học&nbsp;viên</span>
+          </div>
+          <div class="clock-item">
+            <span class="clock-val" id="statYearlyHours">307,632 giờ</span>
+            <span class="clock-lbl">Đồng hồ cộng hưởng 68 học viên / năm</span>
+          </div>
+          <div class="clock-item">
+            <span class="clock-val" id="statSecurity">3 Lớp</span>
+            <span class="clock-lbl">Khiên Soi Đèn Bảo Mật tuyệt&nbsp;đối</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sieu-thi">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Siêu Thị Ứng Dụng Diamond xAI 2027</span>
+          <h2>Chọn Công Cụ — Bấm Copy Lệnh — Dán Là&nbsp;Chạy</h2>
+          <p>Danh sách bên dưới tự động nạp trực tiếp từ <code style="font-weight:800;color:var(--brand-deep);">catalog.json</code> mỗi khi cộng đồng đóng góp ứng dụng&nbsp;mới.</p>
+        </div>
+
+        <div class="filter-panel">
+          <div class="search-row">
+            <input id="searchBox" class="search-input" type="search" placeholder="Gõ tiếng Việt có dấu hoặc không dấu (ví dụ: bai giang, video, zalo, chay bo, lam web, cat clip)...">
+            <button class="btn btn-gold" type="button" id="copyGeminiIndexBtn2" style="padding:11px 16px;font-size:0.9rem;">📋 Copy Link Danh Mục Cho&nbsp;Gemini</button>
+            <a class="btn btn-primary" href="yeu-cau.html" style="padding:11px 16px;font-size:0.9rem;">✨ Yêu Cầu Ứng Dụng Mới / Nâng&nbsp;Cấp</a>
+          </div>
+          <div class="chips-row">
+            <div class="chip-group" id="groupChips" aria-label="Lọc theo nhóm mục tiêu">
+              <button class="chip active" type="button" data-group="ALL">✨ Mọi Nhóm</button>
+              <button class="chip" type="button" data-group="giao-duc">🎓 Giáo Dục</button>
+              <button class="chip" type="button" data-group="than">🏃 Thân (Vrace)</button>
+              <button class="chip" type="button" data-group="tam">🕊️ Tâm</button>
+              <button class="chip" type="button" data-group="tri">💡 Trí</button>
+              <button class="chip" type="button" data-group="media">🎬 Media &amp; Video</button>
+              <button class="chip" type="button" data-group="kinh-doanh">💼 Kinh Doanh</button>
+              <button class="chip" type="button" data-group="tien-ich">🛠️ Tiện Ích</button>
+            </div>
+          </div>
+          <div class="chips-row">
+            <div class="chip-group" id="runtimeChips" aria-label="Lọc theo chế độ chạy">
+              <button class="chip rt-active" type="button" data-rt="ALL">🧭 Mọi Chế Độ</button>
+              <button class="chip" type="button" data-rt="WEB_INSTANT">🟢 Chạy Ngay Trên Web</button>
+              <button class="chip" type="button" data-rt="WEB_TO_PC_HYBRID">🟡 Web sang Windows</button>
+              <button class="chip" type="button" data-rt="PC_DESKTOP_APP">🔵 PC Tự Động Hóa</button>
+            </div>
+            <div class="chip-group" id="levelChips" aria-label="Lọc theo mức độ">
+              <button class="chip lvl-active" type="button" data-level="ALL">Mọi Mức Độ</button>
+              <button class="chip" type="button" data-level="co-ban">🌱 Cơ Bản</button>
+              <button class="chip" type="button" data-level="trung-cap">🌿 Trung Cấp</button>
+              <button class="chip" type="button" data-level="chuyen-sau">🌳 Chuyên Sâu</button>
+            </div>
+            <div class="chip-group" id="tierChips" aria-label="Lọc theo tầng">
+              <button class="chip tier-active" type="button" data-tier="ALL">Mọi Tầng</button>
+              <button class="chip" type="button" data-tier="Public">🌐 Cộng Đồng Mở</button>
+              <button class="chip" type="button" data-tier="Diamond">💎 Diamond xAI 2027</button>
+              <button class="chip" type="button" data-tier="TINH_HOA">🌍 6 Tinh Hoa Toàn Cầu V02</button>
+            </div>
+          </div>
+          <div class="search-tools-row">
+            <div class="result-count-bar">
+              <span id="searchResultCount">Đang tải danh mục ứng dụng...</span>
+              <button type="button" class="btn-reset-filter" id="resetFiltersBtn">↺ Xóa Bộ Lọc</button>
+            </div>
+            <div style="font-size:0.86rem;font-weight:700;color:var(--text-muted);">
+              3 Cửa Tìm Kiếm: <a href="CATALOG.md" target="_blank" rel="noopener" style="color:var(--brand-bright);text-decoration:underline;">GitHub CATALOG.md</a> • <a href="CATALOG_AI_INDEX.md" target="_blank" rel="noopener" style="color:var(--brand-bright);text-decoration:underline;">Gemini AI Index</a> • <a href="MANIFEST_TONG.json" target="_blank" rel="noopener" style="color:var(--brand-bright);text-decoration:underline;">Antigravity Manifest</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="apps-grid" id="appsGrid"></div>
+      </div>
+    </section>
+
+    <section id="kien-truc-lego" class="lego-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Kiến Trúc 3 Ngăn Lego Bất Khả Ghi Đè</span>
+          <h2>Tải Về Nhàn Thân — Sáng Tạo Tự Do — Cập Nhật An&nbsp;Toàn</h2>
+          <p>Từ nỗi lo bấm cập nhật bị mất dữ liệu cá nhân sang hệ thống tách ngăn rõ ràng như tủ 3&nbsp;ngăn.</p>
+        </div>
+
+        <div class="lego-grid">
+          <article class="lego-card">
+            <span class="lego-num">Ngăn 1 • 01_LOI_CHUAN</span>
+            <h3>Bộ Lõi &amp; Khiên Bảo Mật</h3>
+            <p>Chứa bộ quy tắc vận hành, kỹ năng đóng góp cộng đồng, phím dừng khẩn cấp <strong>Ctrl + Shift + Q</strong> và Cổng Soi Đèn Bảo Mật 3 lớp chặn sạch mật khẩu Chrome cùng khóa API.</p>
+          </article>
+          <article class="lego-card">
+            <span class="lego-num">Ngăn 2 • 02_KHO_UNG_DUNG</span>
+            <h3>Kho Ứng Dụng Cài Đặt 1 Chạm</h3>
+            <p>Mỗi ứng dụng là một hộp Lego độc lập kèm tệp <code style="font-weight:700;">app.json</code>, mẫu cấu hình an toàn và lệnh chạy ngay trên máy Windows không cần card đồ họa rời.</p>
+          </article>
+          <article class="lego-card">
+            <span class="lego-num">Ngăn 3 • 03_SANG_TAO_CUA_TOI</span>
+            <h3>Vườn Ươm Riêng Của Học Viên</h3>
+            <p>Được bảo vệ vĩnh viễn không bao giờ bị ghi đè khi chạy <code style="font-weight:700;">Cap_Nhat_Moi_Nhat.bat</code>. Khi tác phẩm chín muồi, gọi kỹ năng <code style="font-weight:700;">dong-gop-cong-dong</code> để lan tỏa lại cho cộng đồng.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cong-diamond">
+      <div class="container">
+        <div class="diamond-banner">
+          <div>
+            <h2>💎 Cổng Kết Nối Diamond xAI 2027 &amp; Tiếp Nhận Yêu&nbsp;Cầu</h2>
+            <p>
+              Toàn bộ ứng dụng cộng đồng mở đã sẵn sàng dùng miễn phí trên <strong>kc2027.life</strong>.
+              Nếu bạn cần <strong>ứng dụng mới</strong>, muốn <strong>nâng cấp</strong> hay cần hỏi nhanh, hãy gửi thẳng qua trang yêu cầu tiếng Việt (nhận mã theo dõi <strong>YC-XXXX</strong>) hoặc nhắn ngay tới <strong>Telegram Bot XUÂN HOÀ XE ĐẦU KÉO</strong> để được hỗ trợ cầm tay chỉ việc trọn&nbsp;đời.
+            </p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a class="btn btn-gold" href="yeu-cau.html">✨ Mở Trang Yêu Cầu Đầy Đủ</a>
+              <a class="btn" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.35);" href="#cong-diamond" target="_blank" rel="noopener">💬 Liên Hệ XUÂN HOÀ XE ĐẦU KÉO</a>
+              <a class="btn" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.35);" href="#">🏠 Trang Chủ Xuân Hoà</a>
+            </div>
+          </div>
+
+          <div class="zalo-box">
+            <div style="font-weight:800;font-size:0.98rem;color:#fde68a;">💬 Hỏi Đáp Nhanh Về XUÂN HOÀ XE ĐẦU KÉO</div>
+            <form class="quick-ask-form" id="quickAskForm">
+              <input class="quick-ask-input" type="text" id="qaName" placeholder="Tên / Biệt danh của bạn..." required>
+              <input class="quick-ask-input" type="text" id="qaContact" placeholder="Telegram / SĐT hoặc Email nhận phản hồi..." required>
+              <input class="quick-ask-input" type="text" id="qaMessage" placeholder="Bạn đang cần ứng dụng hoặc hỗ trợ gì?" required>
+              <button class="btn btn-gold" style="width:100%;" type="submit" id="qaSubmitBtn">📨 Gửi Nhanh Về Telegram Bot</button>
+              <div class="quick-ask-status" id="qaStatus" role="status" aria-live="polite"></div>
+            </form>
+            <a class="btn" style="width:100%;margin-top:6px;background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.38);" href="#cong-diamond" target="_blank" rel="noopener">💬 Liên Hệ XUÂN HOÀ XE ĐẦU KÉO</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>XUÂN HOÀ XE ĐẦU KÉO</strong><br>
+        <small>Hệ sinh thái tự động hóa & nội dung số • XUÂN HOÀ XE ĐẦU KÉO</small>
+      </div>
+      <div class="footer-links">
+        <a href="yeu-cau.html">Gửi Yêu Cầu App</a>
+        <a href="CATALOG.md" target="_blank" rel="noopener">CATALOG.md</a>
+        <a href="CATALOG_AI_INDEX.md" target="_blank" rel="noopener">CATALOG_AI_INDEX.md</a>
+        <a href="catalog.json" target="_blank" rel="noopener">catalog.json</a>
+        <a href="MANIFEST_TONG.json" target="_blank" rel="noopener">MANIFEST_TONG.json</a>
+        <a href="#cong-diamond">XUÂN HOÀ XE ĐẦU KÉO</a>
+        <a href="#top">Lên Đầu Trang ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTopBtn" type="button" aria-label="Cuộn lên đầu trang" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <div class="modal-backdrop" id="promptModal" role="dialog" aria-modal="true" aria-labelledby="modalAppTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <h3 id="modalAppTitle">Xem Trước Câu Lệnh &amp; Yêu Cầu Máy</h3>
+          <div id="modalAppSub" style="font-size:0.9rem;color:var(--text-muted);font-weight:600;margin-top:3px;"></div>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Đóng">✕</button>
+      </div>
+      <div class="req-grid" id="modalReqGrid"></div>
+      <div class="modal-tabs">
+        <button type="button" class="modal-tab active" data-tab="pc">💻 Lệnh PC Đầy Đủ (7 Lớp)</button>
+        <button type="button" class="modal-tab" data-tab="web">🌐 Lệnh Web Cloud</button>
+        <button type="button" class="modal-tab" data-tab="quick">⚡ Lệnh Nhanh (Đã Nạp Skill)</button>
+      </div>
+      <pre class="prompt-pre" id="modalPromptPre"></pre>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;">
+        <button type="button" class="btn btn-gold" id="modalCopyBtn">📋 Copy Lệnh Đang Xem</button>
+        <button type="button" class="btn" style="background:var(--bg-soft);color:var(--brand-deep);border-color:var(--border);" id="modalDoneBtn">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      let scale = Number(localStorage.getItem('kc2027_font_scale') || 1);
+      function applyScale() {
+        scale = Math.min(1.36, Math.max(0.88, Number(scale.toFixed(2))));
+        document.documentElement.style.setProperty('--font-scale', String(scale));
+        localStorage.setItem('kc2027_font_scale', String(scale));
+      }
+      window.adjustFont = function (d) { scale += d; applyScale(); };
+      window.resetFont = function () { scale = 1; applyScale(); };
+      applyScale();
+
+      const btnTop = document.getElementById('scrollTopBtn');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 360) btnTop.classList.add('visible');
+        else btnTop.classList.remove('visible');
+      }, { passive: true });
+
+      const FALLBACK_CATALOG = {
+        stats: { total_apps: 20, hours_saved_per_week_per_member: 129, diamond_members: 68, community_yearly_hours_saved: 456144 },
+        apps: [
+          {
+            id: "01-cam-nang-bat-dau-tu-so-0",
+            name: "Cẩm Nang 6 Trang Lộc Bắt Đầu Từ Số 0",
+            icon: "📘",
+            pillar: "Trí",
+            tier: "Public",
+            quality_badge: "Cộng Đồng Mở",
+            pain_to_result: "Từ bỡ ngỡ sợ công nghệ sang làm chủ AI trong 15 phút",
+            description: "Cẩm nang 6 Trang Lộc chữ to rõ có giọng đọc tiếng Việt và nút tải HTML offline.",
+            hours_saved_per_week: 4,
+            author: "XUÂN HOÀ XE ĐẦU KÉO",
+            web_url: "cam-nang-bat-dau.html",
+            install_prompt: "Hãy mở https://kc2027.life/cam-nang-bat-dau.html và hướng dẫn tôi thực hành từng Trang Lộc."
+          }
+        ]
+      };
+
+      // Hang so duy nhat ket noi Google Apps Script (doGet chong loi CORS -> Google Sheets + Telegram XUÂN HOÀ XE ĐẦU KÉO)
+      // Chu so huu dan URL Web App sau khi Deploy theo HUONG_DAN_DONG_BO_BOT_3_PHUT.md
+      const KC2027_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyKCzgo1RwDDazQD25Ma3kiqIAFRPPC2pSjhlsFKkTQjTzeJy-FTQk5DpdIeL_OpztSnA/exec';
+
+      let allApps = [];
+      let bootstrapPcPrompt = '';
+      let currentModalApp = null;
+      let currentModalTab = 'pc';
+      let currentGroup = 'ALL';
+      let currentLevel = 'ALL';
+      let currentTier = 'ALL';
+      let currentRuntime = 'ALL';
+
+      function stripAccents(str) {
+        return String(str || '')
+          .replace(/đ/g, 'd')
+          .replace(/Đ/g, 'D')
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .toLowerCase();
+      }
+
+      function copyText(text, btn, doneLabel, tipEl) {
+        function done() {
+          const old = btn.dataset.origLabel || btn.textContent;
+          btn.dataset.origLabel = old;
+          btn.textContent = doneLabel || '✅ Đã sao chép lệnh! Dán vào Antigravity';
+          btn.classList.add('copied');
+          if (tipEl) tipEl.classList.add('show');
+          setTimeout(function () {
+            btn.textContent = old;
+            btn.classList.remove('copied');
+          }, 2600);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () {
+            fallbackCopy(text);
+            done();
+          });
+        } else {
+          fallbackCopy(text);
+          done();
+        }
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+
+      function renderStats(stats) {
+        if (!stats) return;
+        document.getElementById('statTotalApps').textContent = stats.total_apps || allApps.length;
+        document.getElementById('statWeeklyHours').textContent = (stats.hours_saved_per_week_per_member || 0) + ' giờ';
+        const yearly = Number(stats.community_yearly_hours_saved || 0);
+        document.getElementById('statYearlyHours').textContent = yearly.toLocaleString('en-US') + ' giờ';
+      }
+
+      function runtimeMeta(mode) {
+        if (mode === 'WEB_INSTANT') return { cls: 'badge-rt-web', lbl: '🟢 Chạy Ngay Trên Web' };
+        if (mode === 'WEB_TO_PC_HYBRID') return { cls: 'badge-rt-hybrid', lbl: '🟡 Web sang Windows' };
+        return { cls: 'badge-rt-pc', lbl: '🔵 PC Tự Động Hóa' };
+      }
+
+      function renderApps() {
+        const rawQ = (document.getElementById('searchBox').value || '').trim();
+        const qNorm = stripAccents(rawQ);
+        const tokens = qNorm ? qNorm.split(' ').filter(Boolean) : [];
+        const grid = document.getElementById('appsGrid');
+        const filtered = allApps.filter(function (app) {
+          if (currentGroup !== 'ALL' && (app.nhom || '') !== currentGroup) return false;
+          if (currentLevel !== 'ALL' && (app.muc_do || '') !== currentLevel) return false;
+          if (currentTier === 'TINH_HOA') {
+            if (!String(app.quality_badge || app.nhan_chat_luong || '').includes('Tinh Hoa')) return false;
+          } else if (currentTier !== 'ALL' && app.tier !== currentTier) return false;
+          if (currentRuntime !== 'ALL' && (app.che_do_chay || app.runtime_mode) !== currentRuntime) return false;
+          if (!tokens.length) return true;
+          const kws = Array.isArray(app.tu_khoa_tim_kiem) ? app.tu_khoa_tim_kiem.join(' ') : '';
+          const hay = stripAccents([
+            app.id, app.ten, app.name, app.description, app.noi_dau, app.pain_to_result,
+            app.tac_gia, app.author, app.nhom, app.nhom_nhan, app.muc_do, app.muc_do_nhan,
+            app.pillar, app.tier, app.tang, app.che_do_chay, app.runtime_mode, kws
+          ].join(' '));
+          return tokens.every(function (t) { return hay.includes(t); });
+        });
+
+        const countEl = document.getElementById('searchResultCount');
+        if (countEl) {
+          countEl.textContent = 'Đang hiển thị ' + filtered.length + ' / ' + allApps.length + ' ứng dụng';
+        }
+
+        if (!filtered.length) {
+          const encQ = encodeURIComponent(rawQ);
+          grid.innerHTML =
+            '<div style="grid-column:1/-1;text-align:center;padding:34px;background:#fff;border-radius:18px;border:1px solid var(--border);font-weight:700;color:var(--text-muted);">' +
+            '<div style="font-size:1.12rem;color:var(--brand-deep);margin-bottom:10px;">Chưa có ứng dụng khớp từ khóa “' + rawQ.replace(/</g, '&lt;') + '”.</div>' +
+            '<div style="margin-bottom:16px;">Bạn không cần biết kỹ thuật — chỉ cần gửi yêu cầu bằng tiếng Việt để hệ thống ghi nhận mã <strong>YC-XXXX</strong> và XUÂN HOÀ XE ĐẦU KÉO cùng AI hoàn thiện giúp bạn!</div>' +
+            '<a class="btn btn-primary" href="yeu-cau.html' + (encQ ? '?q=' + encQ : '') + '">✨ Gửi Yêu Cầu Ứng Dụng Mới Ngay</a>' +
+            '</div>';
+          return;
+        }
+
+        grid.innerHTML = '';
+        filtered.forEach(function (app) {
+          const card = document.createElement('article');
+          card.className = 'app-card';
+          const isDiamond = String(app.tier || '').toLowerCase() === 'diamond';
+          const tierClass = isDiamond ? 'badge-diamond' : 'badge-public';
+          const tierLabel = isDiamond ? '💎 Diamond xAI 2027' : '🌐 Cộng Đồng Mở';
+          const rt = runtimeMeta(app.runtime_mode);
+
+          card.innerHTML = `
+            <div class="app-top">
+              <div class="app-icon">${app.icon || '✨'}</div>
+              <div class="badges">
+                <span class="badge ${rt.cls}">${rt.lbl}</span>
+                <span class="badge badge-pillar">${app.pillar || 'Trí'}</span>
+                <span class="badge ${tierClass}">${tierLabel}</span>
+              </div>
+            </div>
+            <h3>${app.name}</h3>
+            <div class="pain-box">${app.pain_to_result || ''}</div>
+            <p class="app-desc">${app.description || ''}</p>
+            <div class="app-meta">
+              <span>⏱️ Tiết kiệm ~${app.hours_saved_per_week || 0} giờ/tuần</span>
+              <span>✍️ ${app.author || 'XUÂN HOÀ XE ĐẦU KÉO'}</span>
+            </div>
+            <div class="app-actions"></div>
+            <div class="web-copy-tip">💡 Nếu vừa kết nối GitHub lần đầu trên Web, nhớ bấm <strong>+ New Conversation</strong> rồi mới nhấn <strong>Ctrl + V</strong>!</div>
+          `;
+
+          const actions = card.querySelector('.app-actions');
+          const tipEl = card.querySelector('.web-copy-tip');
+
+          const copyWebBtn = document.createElement('button');
+          copyWebBtn.type = 'button';
+          copyWebBtn.className = 'copy-install-btn';
+          copyWebBtn.addEventListener('click', function () {
+            const p = app.web_prompt || app.install_prompt || ('Hãy mở ứng dụng ' + app.name);
+            copyText(p, copyWebBtn, '✅ Đã Copy Bản Web! Dán vào Antigravity Web', tipEl);
+          });
+
+          const copyPcBtn = document.createElement('button');
+          copyPcBtn.type = 'button';
+          copyPcBtn.className = 'copy-pc-btn';
+          copyPcBtn.addEventListener('click', function () {
+            const p = app.pc_prompt || app.install_prompt || ('Hãy cài đặt ứng dụng ' + app.name);
+            copyText(p, copyPcBtn, '✅ Đã Copy Bản PC! Dán vào Antigravity Windows', null);
+          });
+
+          if (app.runtime_mode === 'WEB_INSTANT') {
+            copyWebBtn.textContent = '🌐 Copy Lệnh Bản Web (Khuyên Dùng)';
+            copyPcBtn.textContent = '💻 Copy Lệnh Cài Về Máy PC';
+            copyPcBtn.classList.add('is-secondary');
+            actions.appendChild(copyWebBtn);
+            actions.appendChild(copyPcBtn);
+          } else if (app.runtime_mode === 'PC_DESKTOP_APP') {
+            copyPcBtn.textContent = '💻 Copy Lệnh Cài & Chạy PC (Khuyên Dùng)';
+            copyWebBtn.textContent = '🌐 Copy Lệnh Tạo Gói Tải Từ Web';
+            copyWebBtn.classList.add('is-secondary');
+            actions.appendChild(copyPcBtn);
+            actions.appendChild(copyWebBtn);
+          } else {
+            copyPcBtn.textContent = '💻 Copy Lệnh Chạy PC Windows (1 Chạm)';
+            copyWebBtn.textContent = '🌐 Copy Lệnh Bản Web Cloud';
+            actions.appendChild(copyPcBtn);
+            actions.appendChild(copyWebBtn);
+          }
+
+          const previewBtn = document.createElement('button');
+          previewBtn.type = 'button';
+          previewBtn.className = 'preview-prompt-btn';
+          previewBtn.textContent = '👁️ Xem Trước Lệnh & Yêu Cầu Máy';
+          previewBtn.addEventListener('click', function () { openPromptModal(app); });
+          actions.appendChild(previewBtn);
+
+          const ghUrl = app.public_mirror_tree_url || app.github_tree_url;
+          if (ghUrl) {
+            const ghA = document.createElement('a');
+            ghA.className = 'open-app-link';
+            ghA.href = ghUrl;
+            ghA.target = '_blank';
+            ghA.rel = 'noopener';
+            ghA.textContent = '🔗 Mở Thư Mục Mã Nguồn GitHub';
+            actions.appendChild(ghA);
+          }
+
+          if (app.runtime_mode === 'WEB_INSTANT' && app.live_url && app.live_url.endsWith('.html')) {
+            const openA = document.createElement('a');
+            openA.className = 'open-app-link';
+            openA.href = app.live_url;
+            openA.textContent = '🚀 Mở Chạy Ngay';
+            actions.appendChild(openA);
+          }
+
+          grid.appendChild(card);
+        });
+      }
+
+      document.getElementById('searchBox').addEventListener('input', renderApps);
+      document.querySelectorAll('#groupChips .chip').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#groupChips .chip').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          currentGroup = btn.dataset.group;
+          renderApps();
+        });
+      });
+      document.querySelectorAll('#levelChips .chip').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#levelChips .chip').forEach(function (b) { b.classList.remove('lvl-active'); });
+          btn.classList.add('lvl-active');
+          currentLevel = btn.dataset.level;
+          renderApps();
+        });
+      });
+      document.querySelectorAll('#runtimeChips .chip').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#runtimeChips .chip').forEach(function (b) { b.classList.remove('rt-active'); });
+          btn.classList.add('rt-active');
+          currentRuntime = btn.dataset.rt;
+          renderApps();
+        });
+      });
+      document.querySelectorAll('#tierChips .chip').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#tierChips .chip').forEach(function (b) { b.classList.remove('tier-active'); });
+          btn.classList.add('tier-active');
+          currentTier = btn.dataset.tier;
+          renderApps();
+        });
+      });
+
+      const resetBtn = document.getElementById('resetFiltersBtn');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          document.getElementById('searchBox').value = '';
+          currentGroup = 'ALL'; currentLevel = 'ALL'; currentTier = 'ALL'; currentRuntime = 'ALL';
+          document.querySelectorAll('#groupChips .chip').forEach(function (b) { b.classList.toggle('active', b.dataset.group === 'ALL'); });
+          document.querySelectorAll('#levelChips .chip').forEach(function (b) { b.classList.toggle('lvl-active', b.dataset.level === 'ALL'); });
+          document.querySelectorAll('#runtimeChips .chip').forEach(function (b) { b.classList.toggle('rt-active', b.dataset.rt === 'ALL'); });
+          document.querySelectorAll('#tierChips .chip').forEach(function (b) { b.classList.toggle('tier-active', b.dataset.tier === 'ALL'); });
+          renderApps();
+        });
+      }
+
+      function bindGeminiCatalogCopy(btnId) {
+        const b = document.getElementById(btnId);
+        if (!b) return;
+        b.addEventListener('click', function () {
+          const promptText =
+            'Hãy đọc danh mục ứng dụng KTCS xAI tại https://kc2027.life/CATALOG_AI_INDEX.md. ' +
+            'Khi tôi mô tả công việc hoặc nỗi đau hằng ngày bằng tiếng Việt, hãy gợi ý 2–3 ứng dụng sát nhất trong danh mục kèm link mở nhanh hoặc cách triển khai. ' +
+            'Nếu chưa có ứng dụng phù hợp, hãy hướng dẫn tôi gửi yêu cầu tại https://kc2027.life/yeu-cau.html.';
+          copyText(promptText, b, '✅ Đã Copy Link Danh Mục! Dán vào Gemini Chat', null);
+        });
+      }
+      bindGeminiCatalogCopy('copyGeminiIndexBtn');
+      bindGeminiCatalogCopy('copyGeminiIndexBtn2');
+
+      const qaForm = document.getElementById('quickAskForm');
+      if (qaForm) {
+        qaForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = (document.getElementById('qaName').value || '').trim();
+          const contact = (document.getElementById('qaContact').value || '').trim();
+          const msg = (document.getElementById('qaMessage').value || '').trim();
+          const statusEl = document.getElementById('qaStatus');
+          const code = 'YC-' + String(Date.now()).slice(-4);
+          if (!KC2027_APPS_SCRIPT_URL || KC2027_APPS_SCRIPT_URL.indexOf('DIEN_URL') === 0) {
+            statusEl.textContent = '✅ Mã nháp ' + code + ' đã sẵn sàng! Chủ hệ thống cần dán URL Apps Script thật hoặc bấm nút Telegram bên dưới để nhắn ngay.';
+            return;
+          }
+          const params = new URLSearchParams({
+            action: 'submit',
+            code: code,
+            loai: 'hoi-dap-nhanh',
+            app_lien_quan: 'Chưa xác định',
+            ho_ten: name,
+            lien_he: contact,
+            mo_ta: msg,
+            moi_truong: 'Web / Telegram',
+            nguon: 'kc2027.life/index.html'
+          });
+          fetch(KC2027_APPS_SCRIPT_URL + '?' + params.toString(), { method: 'GET', mode: 'no-cors' })
+            .then(function () {
+              statusEl.textContent = '✅ Đã gửi thành công về XUÂN HOÀ XE ĐẦU KÉO! Mã theo dõi của bạn: ' + code;
+              qaForm.reset();
+            })
+            .catch(function () {
+              statusEl.textContent = '⚠️ Kết nối tạm gián đoạn. Mời bạn bấm nút Telegram XUÂN HOÀ XE ĐẦU KÉO bên dưới nhé!';
+            });
+        });
+      }
+
+      const modalEl = document.getElementById('promptModal');
+      function updateModalPrompt() {
+        if (!currentModalApp) return;
+        const map = {
+          pc: currentModalApp.pc_prompt || currentModalApp.install_prompt || '',
+          web: currentModalApp.web_prompt || currentModalApp.install_prompt || '',
+          quick: currentModalApp.quick_prompt || currentModalApp.pc_prompt || '',
+        };
+        document.getElementById('modalPromptPre').textContent = map[currentModalTab] || '';
+        document.querySelectorAll('#promptModal .modal-tab').forEach(function (t) {
+          t.classList.toggle('active', t.dataset.tab === currentModalTab);
+        });
+      }
+      function openPromptModal(app) {
+        currentModalApp = app;
+        currentModalTab = app.runtime_mode === 'WEB_INSTANT' ? 'web' : 'pc';
+        document.getElementById('modalAppTitle').textContent = (app.icon || '✨') + ' ' + app.name;
+        document.getElementById('modalAppSub').textContent = app.pain_to_result || '';
+        const rb = app.runbook || {};
+        const reqs = [
+          ['Chế độ chạy', app.runtime_label || app.runtime_mode || ''],
+          ['Cổng cục bộ', rb.port ? ('http://127.0.0.1:' + rb.port + '/') : 'Không cần mở cổng'],
+          ['Yêu cầu máy', (rb.system_deps && rb.system_deps.length) ? rb.system_deps.join(', ') : 'Chỉ cần trình duyệt'],
+          ['Gói Python', (rb.pip_packages && rb.pip_packages.length) ? rb.pip_packages.join(', ') : '0 gói ngoài'],
+          ['Kho GitHub', app.repo || 'xuanhoa-xedaukeo/kc2027.life'],
+        ];
+        document.getElementById('modalReqGrid').innerHTML = reqs.map(function (it) {
+          return '<div class="req-item"><strong>' + it[0] + '</strong><span>' + String(it[1]).replace(/</g, '&lt;') + '</span></div>';
+        }).join('');
+        updateModalPrompt();
+        modalEl.classList.add('open');
+      }
+      function closePromptModal() { modalEl.classList.remove('open'); }
+      document.getElementById('modalCloseBtn').addEventListener('click', closePromptModal);
+      document.getElementById('modalDoneBtn').addEventListener('click', closePromptModal);
+      modalEl.addEventListener('click', function (e) { if (e.target === modalEl) closePromptModal(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePromptModal(); });
+      document.querySelectorAll('#promptModal .modal-tab').forEach(function (t) {
+        t.addEventListener('click', function () { currentModalTab = t.dataset.tab; updateModalPrompt(); });
+      });
+      document.getElementById('modalCopyBtn').addEventListener('click', function () {
+        const txt = document.getElementById('modalPromptPre').textContent || '';
+        copyText(txt, this, '✅ Đã Copy Lệnh! Dán vào Antigravity', null);
+      });
+
+      const bootBtn = document.getElementById('copyBootstrapPcBtn');
+      if (bootBtn) {
+        bootBtn.addEventListener('click', function () {
+          const fallbackBoot = 'Bạn là trợ lý KTCS xAI. Hãy kiểm tra git, python, ffmpeg, Chrome trên máy Windows của tôi (không ép cài Docker), tạo thư mục D:\\KTCS_Diamond_2027 (hoặc %USERPROFILE%\\KTCS_Diamond_2027 nếu thiếu ổ D) + KTCS_BI_MAT_CA_NHAN, đọc https://kc2027.life/skill-hoc-vien/SKILL.md và báo cáo bằng tiếng Việt.';
+          copyText(bootstrapPcPrompt || fallbackBoot, bootBtn, '✅ Đã Copy Lệnh Chuẩn Bị Máy!', null);
+        });
+      }
+
+      const skillBtn = document.getElementById('copySkill10sBtn');
+      if (skillBtn) {
+        skillBtn.addEventListener('click', function () {
+          const cmd = 'Hãy đọc kỹ năng chuẩn học viên V3 tại https://kc2027.life/skill-hoc-vien/SKILL.md (dự phòng https://raw.githubusercontent.com/xuanhoa-xedaukeo/kc2027.life/main/skill-hoc-vien/SKILL.md) và kỹ năng Tảng Băng Trôi tại https://raw.githubusercontent.com/xuanhoa-xedaukeo/kc2027.life/main/01_LOI_CHUAN/.agents/skills/tang-bang-troi-github-ktcs/SKILL.md. Ghi nhớ 7 Luật Thực Thi Chống Lỗi V3 (tự chọn ổ D:/%USERPROFILE%, chỉ dùng python -m pip cấm pip.exe, chống WinError 4551, tách core/ + custom/, bảo mật KTCS_BI_MAT_CA_NHAN, Tảng Băng Trôi 2 chế độ, tự kiểm chứng & bàn giao 1 chạm không bọc backtick URL, phím dừng Ctrl + Shift + Q). Sau đó hỏi tôi muốn mở ứng dụng nào từ https://kc2027.life/catalog.json.';
+          copyText(cmd, skillBtn, '✅ Đã Copy Lệnh Nạp Skill V3! Dán vào Antigravity', null);
+        });
+      }
+
+      fetch('catalog.json?v=20261221v3pro')
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (data) {
+          allApps = data.apps || [];
+          bootstrapPcPrompt = data.bootstrap_pc_prompt || '';
+          renderStats(data.stats);
+          renderApps();
+        })
+        .catch(function () {
+          allApps = FALLBACK_CATALOG.apps;
+          renderStats(FALLBACK_CATALOG.stats);
+          renderApps();
+        });
+    })();
+  </script>
+</body>
+</html>

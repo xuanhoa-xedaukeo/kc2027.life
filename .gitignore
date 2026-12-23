@@ -45,3 +45,21 @@ venv/
 02_KHO_UNG_DUNG/*/custom/*
 !02_KHO_UNG_DUNG/*/custom/.gitkeep
 !02_KHO_UNG_DUNG/*/custom/README_TUY_BIEN.md
+
+# Bo sung khoa bao mat ca nhan (XUÂN HOÀ XE ĐẦU KÉO)
+KTCS_BI_MAT_CA_NHAN/
+*cookie*
+*session*
+*.session
+Cookies
+Login Data
+Login Data For Account
+Web Data
+Local State
+service_account.json
+*.env
+.env.local
+.env.production
+.env.development
+custom/config_ca_nhan_bi_mat.json
+03_SANG_TAO_CUA_TOI/Video_Output/
